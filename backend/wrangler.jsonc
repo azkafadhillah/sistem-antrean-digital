@@ -1,0 +1,21 @@
+
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "antrean-api",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-15",
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "QUEUE",
+        "class_name": "QueueState"
+      }
+    ]
+  },
+  "exports": {
+    "QueueState": {
+      "type": "durable-object",
+      "storage": "sqlite"
+    }
+  }
+}
