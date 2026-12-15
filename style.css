@@ -1,0 +1,64 @@
+
+/* Pengaturan dasar */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    margin: 0;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Judul */
+h1 {
+    color: #0f766e;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #334155;
+}
+
+h3 {
+    margin-top: 30px;
+    color: #0f766e;
+}
+
+/* Paragraf */
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Tombol */
+button {
+    background: #0f766e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+button:hover {
+    background: #115e59;
+}
+
+/* Tautan */
+a {
+    display: inline-block;
+    color: #0f766e;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
